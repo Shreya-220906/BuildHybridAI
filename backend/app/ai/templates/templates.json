@@ -1,0 +1,65 @@
+{
+ "_note": "DEMO TEXTS. Tamil/Hindi must be reviewed by native speakers before any real use. No diagnosis wording, no dosage.",
+ "program_names": {
+  "DIABETES": {"en": "diabetes screening", "ta": "நீரிழிவு பரிசோதனை", "hi": "मधुमेह जाँच"},
+  "HYPERTENSION": {"en": "blood pressure screening", "ta": "இரத்த அழுத்தப் பரிசோதனை", "hi": "ब्लड प्रेशर जाँच"},
+  "CERVICAL_CANCER": {"en": "cervical screening", "ta": "கர்ப்பப்பை வாய் பரிசோதனை", "hi": "गर्भाशय ग्रीवा की जाँच"},
+  "BREAST_CANCER": {"en": "breast screening", "ta": "மார்பகப் பரிசோதனை", "hi": "स्तन जाँच"}
+ },
+ "level_phrase": {
+  "NORMAL": {"en": "is normal", "ta": "இயல்பாக உள்ளது", "hi": "सामान्य है"},
+  "ROUTINE_FOLLOWUP": {"en": "needs a follow-up check with a doctor", "ta": "மருத்துவரிடம் தொடர் பரிசோதனை தேவை", "hi": "डॉक्टर से अनुवर्ती जाँच ज़रूरी है"},
+  "PRIORITY": {"en": "needs a doctor's check soon", "ta": "விரைவில் மருத்துவர் பரிசோதனை தேவை", "hi": "जल्द डॉक्टर से जाँच ज़रूरी है"},
+  "URGENT": {"en": "needs a doctor's check today", "ta": "இன்றே மருத்துவர் பரிசோதனை தேவை", "hi": "आज ही डॉक्टर से जाँच ज़रूरी है"}
+ },
+ "next_step": {
+  "NORMAL": {"en": "No action is needed now. Please repeat screening as advised.", "ta": "இப்போது எந்த நடவடிக்கையும் தேவையில்லை. அறிவுறுத்தியபடி மீண்டும் பரிசோதனை செய்யுங்கள்.", "hi": "अभी कुछ करने की ज़रूरत नहीं है। सलाह के अनुसार दोबारा जाँच कराएँ।"},
+  "ROUTINE_FOLLOWUP": {"en": "Please see a doctor", "ta": "மருத்துவரைப் பாருங்கள்", "hi": "कृपया डॉक्टर से मिलें"},
+  "PRIORITY": {"en": "Please talk to a doctor", "ta": "மருத்துவரிடம் பேசுங்கள்", "hi": "कृपया डॉक्टर से बात करें"},
+  "URGENT": {"en": "Please contact the clinic today", "ta": "இன்றே மருத்துவமனையைத் தொடர்புகொள்ளுங்கள்", "hi": "कृपया आज ही क्लिनिक से संपर्क करें"}
+ },
+ "steps": {
+  "NORMAL": {"en": ["No action now", "Repeat screening as advised"], "ta": ["இப்போது நடவடிக்கை தேவையில்லை", "அறிவுறுத்தியபடி மீண்டும் பரிசோதனை"], "hi": ["अभी कुछ करने की ज़रूरत नहीं", "सलाह के अनुसार दोबारा जाँच"]},
+  "ROUTINE_FOLLOWUP": {"en": ["See your clinic doctor", "Do a confirmation test if asked", "Come for the follow-up visit"], "ta": ["உங்கள் மருத்துவரைப் பாருங்கள்", "கேட்டால் உறுதிப்படுத்தும் பரிசோதனை செய்யுங்கள்", "தொடர் வருகைக்கு வாருங்கள்"], "hi": ["अपने क्लिनिक के डॉक्टर से मिलें", "कहने पर पुष्टि जाँच कराएँ", "अनुवर्ती मुलाकात पर आएँ"]},
+  "PRIORITY": {"en": ["Talk to a doctor", "Get a confirmation test if the doctor asks", "Visit the specialist if referred"], "ta": ["மருத்துவரிடம் பேசுங்கள்", "மருத்துவர் கூறினால் உறுதிப்படுத்தும் பரிசோதனை செய்யுங்கள்", "பரிந்துரைத்தால் சிறப்பு மருத்துவரைச் சந்தியுங்கள்"], "hi": ["डॉक्टर से बात करें", "डॉक्टर कहें तो पुष्टि जाँच कराएँ", "रेफर किए जाने पर विशेषज्ञ से मिलें"]},
+  "URGENT": {"en": ["Contact the clinic today", "Go to the nearest hospital if you feel very unwell", "Follow the doctor's advice"], "ta": ["இன்றே மருத்துவமனையைத் தொடர்புகொள்ளுங்கள்", "மிகவும் உடல்நிலை சரியில்லையெனில் அருகிலுள்ள மருத்துவமனைக்குச் செல்லுங்கள்", "மருத்துவரின் ஆலோசனையைப் பின்பற்றுங்கள்"], "hi": ["आज ही क्लिनिक से संपर्क करें", "बहुत बीमार महसूस हो तो नज़दीकी अस्पताल जाएँ", "डॉक्टर की सलाह मानें"]}
+ },
+ "notice": {
+  "standard": {"en": "Hello {name}, your {program} result: {level_phrase}. {next_step} by {deadline}. Contact: {contact}.", "ta": "வணக்கம் {name}, உங்கள் {program} முடிவு: {level_phrase}. {next_step} - {deadline}க்குள். தொடர்புக்கு: {contact}.", "hi": "नमस्ते {name}, आपकी {program} का परिणाम: {level_phrase}। {next_step}, {deadline} तक। संपर्क: {contact}।"},
+  "urgent": {"en": "Hello {name}, your {program} result: {level_phrase}. Please contact {contact} today.", "ta": "வணக்கம் {name}, உங்கள் {program} முடிவு: {level_phrase}. இன்றே {contact} ஐத் தொடர்புகொள்ளுங்கள்.", "hi": "नमस्ते {name}, आपकी {program} का परिणाम: {level_phrase}। कृपया आज ही {contact} से संपर्क करें।"},
+  "normal": {"en": "Hello {name}, your {program} result: {level_phrase}. {next_step}", "ta": "வணக்கம் {name}, உங்கள் {program} முடிவு: {level_phrase}. {next_step}", "hi": "नमस्ते {name}, आपकी {program} का परिणाम: {level_phrase}। {next_step}"}
+ },
+ "app_explainer": {
+  "en": "Hello {name}. Your {program} result: {level_phrase}. A screening result is not a final answer, so a doctor needs to check it. What to do: {next_step}. Please do this by {deadline}. Questions? Contact {contact}.",
+  "ta": "வணக்கம் {name}. உங்கள் {program} முடிவு: {level_phrase}. இது பரிசோதனை முடிவு மட்டுமே, இறுதி முடிவு அல்ல; மருத்துவர் சரிபார்க்க வேண்டும். என்ன செய்ய வேண்டும்: {next_step}. {deadline}க்குள் செய்யுங்கள். கேள்விகளுக்கு: {contact}.",
+  "hi": "नमस्ते {name}। आपकी {program} का परिणाम: {level_phrase}। यह केवल जाँच का परिणाम है, अंतिम निष्कर्ष नहीं, इसलिए डॉक्टर को देखना ज़रूरी है। क्या करें: {next_step}। कृपया {deadline} तक करें। सवाल हों तो संपर्क करें: {contact}।"
+ },
+ "reminder_ack": {"en": "Hello {name}, please read your {program} result and reply or open the app. Contact: {contact}.", "ta": "வணக்கம் {name}, உங்கள் {program} முடிவைப் பார்த்து பதிலளிக்கவும். தொடர்புக்கு: {contact}.", "hi": "नमस्ते {name}, कृपया अपनी {program} का परिणाम देखें और जवाब दें। संपर्क: {contact}।"},
+ "book_appointment": {"en": "Hello {name}, a specialist at {org} has accepted your referral. Please book a visit in the app or call {contact}.", "ta": "வணக்கம் {name}, {org} சிறப்பு மருத்துவர் உங்கள் பரிந்துரையை ஏற்றுக்கொண்டார். வருகையை முன்பதிவு செய்யுங்கள்: {contact}.", "hi": "नमस्ते {name}, {org} के विशेषज्ञ ने आपका रेफरल स्वीकार कर लिया है। कृपया मुलाकात बुक करें: {contact}।"},
+ "appointment_confirm": {"en": "Hello {name}, your visit at {org} is booked for {when}. Contact: {contact}.", "ta": "வணக்கம் {name}, {org} இல் உங்கள் வருகை {when} அன்று உறுதி செய்யப்பட்டது. தொடர்புக்கு: {contact}.", "hi": "नमस्ते {name}, {org} में आपकी मुलाकात {when} को तय हुई है। संपर्क: {contact}।"},
+ "appointment_reminder": {"en": "Reminder: your visit at {org} is {when}. Contact: {contact}.", "ta": "நினைவூட்டல்: {org} இல் உங்கள் வருகை {when}. தொடர்புக்கு: {contact}.", "hi": "याद दिलाना: {org} में आपकी मुलाकात {when} को है। संपर्क: {contact}।"},
+ "barrier_question": {"en": "Hello {name}, we missed you at your visit. What stopped you? Reply: 1 Distance, 2 Cost, 3 Work time, 4 Language, 5 Fear, 6 Family duty. Contact: {contact}", "ta": "வணக்கம் {name}, உங்கள் வருகையில் உங்களைப் பார்க்க முடியவில்லை. என்ன தடையாக இருந்தது? 1 தூரம், 2 செலவு, 3 வேலை நேரம், 4 மொழி, 5 பயம், 6 குடும்பப் பொறுப்பு. தொடர்புக்கு: {contact}", "hi": "नमस्ते {name}, हम आपको आपकी मुलाकात पर नहीं देख पाए। क्या रुकावट थी? 1 दूरी, 2 खर्च, 3 काम का समय, 4 भाषा, 5 डर, 6 घर की ज़िम्मेदारी। संपर्क: {contact}"},
+ "recovery_offer": {"en": "Hello {name}, we can help: {offer}. Contact: {contact}.", "ta": "வணக்கம் {name}, நாங்கள் உதவ முடியும்: {offer}. தொடர்புக்கு: {contact}.", "hi": "नमस्ते {name}, हम मदद कर सकते हैं: {offer}। संपर्क: {contact}।"},
+ "offers": {
+  "EVENING_SLOT_OFFER": {"en": "an evening visit after 5:30 PM is available", "ta": "மாலை 5:30க்குப் பிறகு வருகை நேரம் உள்ளது", "hi": "शाम 5:30 बजे के बाद की मुलाकात उपलब्ध है"},
+  "TELECONSULT_OFFER": {"en": "you can speak to a doctor by phone or video", "ta": "மருத்துவரிடம் தொலைபேசியில் பேசலாம்", "hi": "आप डॉक्टर से फ़ोन पर बात कर सकते हैं"},
+  "NEARER_PROVIDER_OFFER": {"en": "a nearer clinic is available", "ta": "அருகிலுள்ள மருத்துவமனையில் நேரம் உள்ளது", "hi": "नज़दीकी क्लिनिक में समय उपलब्ध है"},
+  "RESCHEDULE_OFFER": {"en": "we can move your visit to a better time", "ta": "உங்கள் வருகையை வசதியான நேரத்திற்கு மாற்றலாம்", "hi": "हम आपकी मुलाकात का समय बदल सकते हैं"},
+  "TRANSPORT_HELP": {"en": "we can help arrange travel", "ta": "பயண ஏற்பாட்டில் உதவ முடியும்", "hi": "हम यात्रा में मदद कर सकते हैं"},
+  "COST_SUPPORT_INFO": {"en": "information on low-cost or free care is available", "ta": "குறைந்த செலவு அல்லது இலவச சிகிச்சை தகவல் உள்ளது", "hi": "कम खर्च या मुफ़्त इलाज की जानकारी उपलब्ध है"},
+  "LANGUAGE_SWITCH": {"en": "we will contact you in your preferred language", "ta": "உங்கள் விருப்ப மொழியில் தொடர்பு கொள்வோம்", "hi": "हम आपकी पसंद की भाषा में संपर्क करेंगे"},
+  "SMS_REMINDER": {"en": "please remember your next step", "ta": "உங்கள் அடுத்த படியை நினைவில் கொள்ளுங்கள்", "hi": "कृपया अपना अगला कदम याद रखें"},
+  "VOICE_CALL": {"en": "we will call you to explain the next step", "ta": "அடுத்த படியை விளக்க உங்களை அழைப்போம்", "hi": "हम अगला कदम समझाने के लिए आपको फ़ोन करेंगे"},
+  "COORDINATOR_CALL": {"en": "our care coordinator will call you", "ta": "எங்கள் ஒருங்கிணைப்பாளர் உங்களை அழைப்பார்", "hi": "हमारे कोऑर्डिनेटर आपको फ़ोन करेंगे"},
+  "COMMUNITY_WORKER_VISIT": {"en": "a community health worker will visit you", "ta": "சுகாதாரப் பணியாளர் உங்களைச் சந்திப்பார்", "hi": "स्वास्थ्य कार्यकर्ता आपसे मिलने आएँगे"}
+ },
+ "closure_done": {"en": "Hello {name}, your follow-up is complete. Thank you. Contact us if you need help: {contact}.", "ta": "வணக்கம் {name}, உங்கள் தொடர் சிகிச்சை நிறைவடைந்தது. நன்றி. உதவிக்கு: {contact}.", "hi": "नमस्ते {name}, आपकी अनुवर्ती देखभाल पूरी हो गई है। धन्यवाद। मदद के लिए: {contact}।"},
+ "comprehension": {
+  "question": {"en": "What should you do next?", "ta": "அடுத்து என்ன செய்ய வேண்டும்?", "hi": "आपको आगे क्या करना चाहिए?"},
+  "options": {
+   "VISIT_DOCTOR": {"en": "Talk to or visit a doctor", "ta": "மருத்துவரிடம் பேசுவேன் / செல்வேன்", "hi": "डॉक्टर से बात करूँगा / मिलूँगा"},
+   "WAIT": {"en": "Wait and see", "ta": "காத்திருப்பேன்", "hi": "इंतज़ार करूँगा"},
+   "IGNORE": {"en": "Do nothing", "ta": "எதுவும் செய்ய மாட்டேன்", "hi": "कुछ नहीं करूँगा"}
+  }
+ }
+}

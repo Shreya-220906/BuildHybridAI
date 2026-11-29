@@ -1,0 +1,215 @@
+{
+ "Role": [
+  "PATIENT",
+  "CLINICIAN",
+  "COORDINATOR",
+  "SCREENING_WORKER",
+  "ADMIN"
+ ],
+ "Language": [
+  "en",
+  "ta",
+  "hi"
+ ],
+ "Channel": [
+  "APP",
+  "SMS",
+  "VOICE_CALL",
+  "WHATSAPP",
+  "COORDINATOR_CALL",
+  "COMMUNITY_WORKER_VISIT"
+ ],
+ "OrgType": [
+  "SCREENING_CENTRE",
+  "LAB",
+  "PRIMARY_CARE",
+  "HOSPITAL",
+  "SPECIALIST_CLINIC"
+ ],
+ "ProgramCode": [
+  "DIABETES",
+  "HYPERTENSION",
+  "CERVICAL_CANCER",
+  "BREAST_CANCER"
+ ],
+ "ActionabilityLevel": [
+  "NORMAL",
+  "ROUTINE_FOLLOWUP",
+  "PRIORITY",
+  "URGENT"
+ ],
+ "CaseStatus": [
+  "RESULT_RECORDED",
+  "PATIENT_NOTIFIED",
+  "PATIENT_ACKNOWLEDGED",
+  "CONSULTATION_PENDING",
+  "CONSULTED",
+  "CONFIRMATORY_TEST_PENDING",
+  "CONFIRMATORY_TEST_DONE",
+  "REFERRAL_PENDING",
+  "REFERRAL_ACCEPTED",
+  "APPOINTMENT_BOOKED",
+  "APPOINTMENT_MISSED",
+  "RECOVERY_IN_PROGRESS",
+  "APPOINTMENT_ATTENDED",
+  "TREATMENT_OR_SURVEILLANCE_STARTED",
+  "CLOSED_COMPLETED",
+  "CLOSED_NOT_ACTIONABLE",
+  "CLOSED_PATIENT_DECLINED",
+  "CLOSED_UNREACHABLE",
+  "CLOSED_TRANSFERRED",
+  "CLOSED_OTHER"
+ ],
+ "NotificationStatus": [
+  "QUEUED",
+  "SENT",
+  "DELIVERED",
+  "READ",
+  "ACKNOWLEDGED",
+  "FAILED"
+ ],
+ "ConsultType": [
+  "PATIENT_CLINICIAN",
+  "CLINICIAN_CLINICIAN"
+ ],
+ "ConsultMode": [
+  "TELE",
+  "IN_PERSON",
+  "ASYNC_MESSAGE"
+ ],
+ "ConsultStatus": [
+  "REQUESTED",
+  "SCHEDULED",
+  "COMPLETED",
+  "CANCELLED",
+  "NO_SHOW"
+ ],
+ "ReferralStatus": [
+  "PENDING",
+  "ACCEPTED",
+  "REJECTED",
+  "EXPIRED",
+  "COMPLETED",
+  "CANCELLED"
+ ],
+ "AppointmentStatus": [
+  "OFFERED",
+  "BOOKED",
+  "ATTENDED",
+  "MISSED",
+  "CANCELLED",
+  "RESCHEDULED"
+ ],
+ "AppointmentType": [
+  "CONFIRMATORY_TEST",
+  "SPECIALIST_CONSULT",
+  "TREATMENT",
+  "SURVEILLANCE"
+ ],
+ "AlertType": [
+  "URGENT_RESULT",
+  "OVERDUE_STEP",
+  "UNASSIGNED_CASE",
+  "REFERRAL_REJECTED",
+  "PATIENT_UNREACHABLE",
+  "HIGH_DROPOFF_RISK",
+  "BOTTLENECK"
+ ],
+ "AlertSeverity": [
+  "INFO",
+  "WARNING",
+  "CRITICAL"
+ ],
+ "AlertStatus": [
+  "OPEN",
+  "ACKNOWLEDGED",
+  "RESOLVED"
+ ],
+ "BarrierCategory": [
+  "DISTANCE",
+  "COST",
+  "WORK_TIMING",
+  "LANGUAGE",
+  "FEAR_STIGMA",
+  "FAMILY_CARE_DUTY",
+  "FORGOT",
+  "TRANSPORT",
+  "NOT_UNDERSTOOD",
+  "PROVIDER_UNAVAILABLE",
+  "OTHER"
+ ],
+ "InterventionType": [
+  "SMS_REMINDER",
+  "VOICE_CALL",
+  "COORDINATOR_CALL",
+  "COMMUNITY_WORKER_VISIT",
+  "RESCHEDULE_OFFER",
+  "NEARER_PROVIDER_OFFER",
+  "TELECONSULT_OFFER",
+  "COST_SUPPORT_INFO",
+  "LANGUAGE_SWITCH",
+  "EVENING_SLOT_OFFER",
+  "TRANSPORT_HELP"
+ ],
+ "InterventionStatus": [
+  "PLANNED",
+  "EXECUTED",
+  "SUCCEEDED",
+  "FAILED",
+  "SKIPPED"
+ ],
+ "ClosureEvidence": [
+  "PATIENT_ATTENDED_SPECIALIST",
+  "TREATMENT_STARTED",
+  "SURVEILLANCE_SCHEDULED",
+  "NORMAL_CONFIRMATORY_RESULT",
+  "PATIENT_DECLINED_DOCUMENTED",
+  "UNREACHABLE_AFTER_ATTEMPTS",
+  "TRANSFERRED_OUT",
+  "CLINICIAN_OVERRIDE"
+ ],
+ "status_labels": {
+  "RESULT_RECORDED": "Result recorded",
+  "PATIENT_NOTIFIED": "Patient informed",
+  "PATIENT_ACKNOWLEDGED": "Patient acknowledged",
+  "CONSULTATION_PENDING": "Consultation pending",
+  "CONSULTED": "Consulted",
+  "CONFIRMATORY_TEST_PENDING": "Confirmatory test pending",
+  "CONFIRMATORY_TEST_DONE": "Confirmatory test done",
+  "REFERRAL_PENDING": "Referral awaiting acceptance",
+  "REFERRAL_ACCEPTED": "Referral accepted",
+  "APPOINTMENT_BOOKED": "Appointment booked",
+  "APPOINTMENT_MISSED": "Appointment missed",
+  "RECOVERY_IN_PROGRESS": "Recovery in progress",
+  "APPOINTMENT_ATTENDED": "Appointment attended",
+  "TREATMENT_OR_SURVEILLANCE_STARTED": "Care started",
+  "CLOSED_COMPLETED": "Closed \u2013 completed",
+  "CLOSED_NOT_ACTIONABLE": "Closed \u2013 not actionable",
+  "CLOSED_PATIENT_DECLINED": "Closed \u2013 patient declined",
+  "CLOSED_UNREACHABLE": "Closed \u2013 unreachable",
+  "CLOSED_TRANSFERRED": "Closed \u2013 transferred",
+  "CLOSED_OTHER": "Closed \u2013 other"
+ },
+ "status_order": [
+  "RESULT_RECORDED",
+  "PATIENT_NOTIFIED",
+  "PATIENT_ACKNOWLEDGED",
+  "CONSULTATION_PENDING",
+  "CONSULTED",
+  "CONFIRMATORY_TEST_PENDING",
+  "CONFIRMATORY_TEST_DONE",
+  "REFERRAL_PENDING",
+  "REFERRAL_ACCEPTED",
+  "APPOINTMENT_BOOKED",
+  "APPOINTMENT_MISSED",
+  "RECOVERY_IN_PROGRESS",
+  "APPOINTMENT_ATTENDED",
+  "TREATMENT_OR_SURVEILLANCE_STARTED",
+  "CLOSED_COMPLETED",
+  "CLOSED_NOT_ACTIONABLE",
+  "CLOSED_PATIENT_DECLINED",
+  "CLOSED_UNREACHABLE",
+  "CLOSED_TRANSFERRED",
+  "CLOSED_OTHER"
+ ]
+}

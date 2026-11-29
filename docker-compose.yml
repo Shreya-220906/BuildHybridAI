@@ -1,0 +1,7 @@
+services:
+  backend:
+    build: ./backend
+    ports: ["8000:8000"]
+    environment:
+      DEMO_MODE: "true"
+      CORS_ORIGINS: "http://localhost:5173"

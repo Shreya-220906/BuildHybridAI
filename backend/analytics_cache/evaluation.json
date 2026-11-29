@@ -1,0 +1,163 @@
+{
+ "baseline": {
+  "median_hours_to_notification": 30.5,
+  "median_hours_to_consult": 366.9,
+  "median_hours_to_appointment": 657.1,
+  "median_hours_to_treatment": 668.7,
+  "referral_completion_pct": 50.9,
+  "appointment_completion_pct": 71.0,
+  "unresolved_actionable_45d_pct": 67.0,
+  "documented_closure_pct": 7.2,
+  "loop_closure_rate_pct": 7.2,
+  "closure_rate": 0.072,
+  "appointment_completion": 0.71,
+  "notified_in_sla_pct": 0.3,
+  "unresolved_actionable_pct": 67.0,
+  "median_days_to_care": 27.9
+ },
+ "with_screen2care": {
+  "median_hours_to_notification": 2.5,
+  "median_hours_to_consult": 43.4,
+  "median_hours_to_appointment": 206.3,
+  "median_hours_to_treatment": 230.7,
+  "referral_completion_pct": 89.0,
+  "appointment_completion_pct": 91.3,
+  "unresolved_actionable_45d_pct": 18.7,
+  "documented_closure_pct": 78.6,
+  "loop_closure_rate_pct": 78.6,
+  "closure_rate": 0.786,
+  "appointment_completion": 0.913,
+  "notified_in_sla_pct": 93.0,
+  "unresolved_actionable_pct": 18.7,
+  "median_days_to_care": 9.6
+ },
+ "simulated": true,
+ "n_cases": 2000,
+ "seed": 42,
+ "assumptions": [
+  "Patient features and a hidden behaviour model (app/ai/behaviour.py) drive completion; clinical values are not used in this simulation.",
+  "Baseline = single SMS at result, no owner, no tracking, no recovery, no provider matching, notice in a default language.",
+  "Baseline: median 30h to notification; 14d to consult; 25d to appointment; referral->appointment conversion 70%.",
+  "Screen2Care: language-matched notice (removes language effect), acknowledgement + reminders (ack prob 0.90 vs 0.65), provider matching (distance effect -30%).",
+  "Screen2Care: barrier-aware recovery succeeds with the per-intervention probabilities in INTERVENTION_SUCCESS (avg ~0.55) for patients who miss an appointment.",
+  "Screen2Care: documented closure for 97% of completed cases (closure guard); baseline documents 20% informally.",
+  "Seeded RNG (42). Numbers show what the pipeline would measure, not real-world effect size."
+ ],
+ "fairness": {
+  "baseline": [
+   {
+    "dimension": "language",
+    "groups": [
+     {
+      "key": "en",
+      "cases": 234,
+      "loop_closure_pct": 6.8
+     },
+     {
+      "key": "hi",
+      "cases": 498,
+      "loop_closure_pct": 5.8
+     },
+     {
+      "key": "ta",
+      "cases": 1268,
+      "loop_closure_pct": 7.8
+     }
+    ]
+   },
+   {
+    "dimension": "sex",
+    "groups": [
+     {
+      "key": "F",
+      "cases": 1070,
+      "loop_closure_pct": 8.0
+     },
+     {
+      "key": "M",
+      "cases": 930,
+      "loop_closure_pct": 6.2
+     }
+    ]
+   },
+   {
+    "dimension": "district",
+    "groups": [
+     {
+      "key": "Erode",
+      "cases": 681,
+      "loop_closure_pct": 8.1
+     },
+     {
+      "key": "Namakkal",
+      "cases": 683,
+      "loop_closure_pct": 6.6
+     },
+     {
+      "key": "Salem",
+      "cases": 636,
+      "loop_closure_pct": 6.9
+     }
+    ]
+   }
+  ],
+  "with_screen2care": [
+   {
+    "dimension": "language",
+    "groups": [
+     {
+      "key": "en",
+      "cases": 234,
+      "loop_closure_pct": 81.2
+     },
+     {
+      "key": "hi",
+      "cases": 498,
+      "loop_closure_pct": 76.7
+     },
+     {
+      "key": "ta",
+      "cases": 1268,
+      "loop_closure_pct": 78.9
+     }
+    ]
+   },
+   {
+    "dimension": "sex",
+    "groups": [
+     {
+      "key": "F",
+      "cases": 1070,
+      "loop_closure_pct": 79.0
+     },
+     {
+      "key": "M",
+      "cases": 930,
+      "loop_closure_pct": 78.2
+     }
+    ]
+   },
+   {
+    "dimension": "district",
+    "groups": [
+     {
+      "key": "Erode",
+      "cases": 681,
+      "loop_closure_pct": 78.3
+     },
+     {
+      "key": "Namakkal",
+      "cases": 683,
+      "loop_closure_pct": 79.1
+     },
+     {
+      "key": "Salem",
+      "cases": 636,
+      "loop_closure_pct": 78.5
+     }
+    ]
+   }
+  ]
+ },
+ "label": "Simulated results under stated assumptions - not clinical evidence."
+}

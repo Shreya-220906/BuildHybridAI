@@ -1,0 +1,19 @@
+# Render Blueprint. Backend only. Free tier = ephemeral disk: SQLite resets (and reseeds) on every deploy/restart/idle wake-up.
+services:
+  - type: web
+    name: screen2care-api
+    runtime: docker
+    rootDir: backend
+    plan: free
+    healthCheckPath: /api/v1/health
+    envVars:
+      - key: DEMO_MODE
+        value: "true"
+      - key: AUTO_SEED
+        value: "true"
+      - key: JWT_SECRET
+        generateValue: true
+      - key: CORS_ORIGINS
+        sync: false          # set to your Vercel URL, e.g. https://screen2care.vercel.app (no trailing slash)
+      - key: CORS_ORIGIN_REGEX
+        value: "https://.*\\.vercel\\.app"
