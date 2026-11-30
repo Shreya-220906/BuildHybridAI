@@ -1,0 +1,13 @@
+__pycache__
+*.pyc
+.venv
+venv
+.env
+.env.*
+!.env.example
+*.local
+*.db
+*.db-*
+analytics_cache
+.git
+.DS_Store

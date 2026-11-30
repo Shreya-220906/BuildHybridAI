@@ -1,26 +1,26 @@
-
 # Python
 __pycache__/
-*.py[cod]
+*.pyc
 .venv/
-venv/
 
-# Environment variables and secrets
-.env
-.env.*
-!.env.example
-
-# Node.js
+# Node
 node_modules/
 dist/
 
-# Local databases
+# Environment files (keep templates)
+.env
+.env.*
+!.env.example
+!**/.env.example
+*.local
+
+# Runtime databases and generated files
 *.db
 *.db-*
+backend/analytics_cache/
 
-# IDE and OS files
-.vscode/
-.idea/
+# IDE / OS
 .DS_Store
 Thumbs.db
-
+.idea/
+.vscode/

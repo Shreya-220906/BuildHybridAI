@@ -12,3 +12,9 @@
 | Hospital recommendations | Provider options and referrals now carry condition, screening detail and required speciality; shown in the match table, referral panel, referral inbox and patient booking page |
 
 Existing database? Delete `backend/screen2care.db` once so the starter patient cases are seeded (or use Demo → Reset).
+
+## Additional local deployment preparation (2026-11-29)
+- Removed the backend source bind-mount from Compose so the container runs the built image contents.
+- Added a named Docker volume for SQLite persistence and configured the Compose database path under `/data`.
+- Added Docker build-context ignore files for the root, frontend, and backend to exclude local env files, dependencies, caches, and databases.
+- Added Node.js 24.12+ prerequisite note to the README because the resolved Firebase packages declare that minimum.

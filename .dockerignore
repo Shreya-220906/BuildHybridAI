@@ -1,0 +1,26 @@
+# Version control and local environment
+.git
+.gitignore
+.env
+.env.*
+!.env.example
+*.local
+
+# Dependencies and build output
+node_modules
+dist
+.venv
+venv
+__pycache__
+*.pyc
+
+# Local databases and generated data
+*.db
+*.db-*
+backend/analytics_cache
+
+# IDE / OS noise
+.vscode
+.idea
+.DS_Store
+Thumbs.db
